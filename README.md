@@ -1,6 +1,6 @@
 # Davenly privacy policy
 
-Effective December 28, 2026
+Effective December 30, 2026
 
 Davenly is a siddur, Tehillim, Chitas and zmanim app. This policy says what happens to your information when you use the version from Google Play.
 
@@ -20,10 +20,11 @@ To show a place's name, or to find a city you type, the app uses your phone's ow
 
 ## Websites the app gets texts from
 
-The app downloads prayers and lessons from Sefaria (sefaria.org) and the day's Chumash portion from Chabad.org. As with any website, they can see your internet address, which text was asked for and that the request came from Davenly. The app doesn't send them your name, your location or what you enter. Their own privacy policies apply. Links you tap open in another app or your browser.
+The app downloads prayers and lessons from Sefaria (sefaria.org) and Hayom Yom and the day's lessons from Chabad.org. Hayom Yom is read from Chabad.org's own page, opened inside the app, so Chabad.org may use its own cookies there, as in a browser. As with any website, they can see your internet address, which text was asked for and that the request came from Davenly. The app doesn't send them your name, your location or what you enter. Their own privacy policies apply. Links you tap open in another app or your browser.
 
 ## What you choose to send
 
+- If you turn on nekudos for Sefer Hamitzvos and Hayom Yom, the Hebrew text of that lesson is sent to Dicta (dicta.org.il), which adds them. Nothing about you is sent with it. This is off unless you turn it on.
 - Feedback and crash reports open in your email app. You see the message and decide whether to send it. It includes the app version, phone model and Android version. We use it only to answer you and fix the app.
 - Sharing or exporting sends what you picked to where you picked.
 - If you add a web address to a reminder, or let it tell other apps on your phone, the reminder's details are sent there each time it rings. This is off unless you set it up.
